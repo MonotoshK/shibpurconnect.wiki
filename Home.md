@@ -1,20 +1,20 @@
-Welcome to the shibpurconnect wiki! 
+#Welcome to the shibpurconnect wiki! 
 
- Step-1
+##Step-1
 
-First have a look to the platforms avaialable.
+###First have a look to the platforms avaialable.
 
 * [ShibpurConnect Classical](http://shibpurconnect.org)  
 * [ShibpurConnect Realtime](http://shibpur.azurewebsites.net)  
 * [ShibpurConnect Utimate](https://play.google.com/store/apps/details?id=bp.shibpur.pk_android.shibpurconnect&hl=en)  
 
-Step-2
+##Step-2
 
-Now take a 5-minutes tour to the concepts:- [YouTube video link]()  
+###Now take a 5-minutes tour to the concepts:- [YouTube video link]()  
 
-Step-3  
+##Step-3  
 
-Take a specific help-trail that suits you:-  
+###Take a specific help-trail that suits you:-  
 * [Alumni as an User]()  
 * [Student as an User]()  
 * [Administrator in BackEnd]()  
