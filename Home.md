@@ -10,6 +10,12 @@ First have a look to the platforms avaialable.
 
 Step-2
 
-Now take a 5-minutes tour to the concepts:- YouTube video link
+Now take a 5-minutes tour to the concepts:- [YouTube video link]()  
 
+Step-3  
 
+Take a specific help-trail that suits you:-  
+* [Alumni as an User]()  
+* [Student as an User]()  
+* [Administrator in BackEnd]()  
+* [Developer for Future]()  
