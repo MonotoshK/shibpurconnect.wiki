@@ -1,8 +1,9 @@
-#Welcome to the shibpurconnect wiki! 
+#Welcome to the ShibpurConnect wiki! 
 
 ##Step-1
 
-###First have a look to the platforms avaialable.
+###First have a look to the platforms avaialable.  
+(Make sure you comeback here again!)  
 
 * [ShibpurConnect Classical](http://shibpurconnect.org)  
 * [ShibpurConnect Realtime](http://shibpur.azurewebsites.net)  
@@ -10,7 +11,7 @@
 
 ##Step-2
 
-###Now take a 5-minutes tour to the concepts:- [YouTube video link]()  
+###Now take a 5-minutes tour to the concepts:- ##[YouTube video link]()  
 
 ##Step-3  
 
