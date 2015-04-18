@@ -12,7 +12,7 @@
 ##Step-2
 
 ###Now take a 5-minutes tour to the concepts:-  
-##[YouTube video link]()  
+[YouTube video link]()  
 
 ##Step-3  
 
